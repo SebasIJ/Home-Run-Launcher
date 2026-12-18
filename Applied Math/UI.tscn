@@ -1,0 +1,135 @@
+[gd_scene load_steps=2 format=3 uid="uid://dafhr6k53do7e"]
+
+[ext_resource type="FontFile" uid="uid://bwtj66c5qnq6p" path="res://fonts/Xolonium-Regular.ttf" id="1_dngvw"]
+
+[node name="Interface" type="CanvasLayer"]
+
+[node name="Time" type="Label" parent="."]
+visible = false
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -21.5
+offset_top = 100.0
+offset_right = 21.5
+offset_bottom = 173.0
+grow_horizontal = 2
+size_flags_horizontal = 4
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("1_dngvw")
+theme_override_font_sizes/font_size = 60
+text = "5
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Score" type="Label" parent="."]
+visible = false
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -21.5
+offset_top = 100.0
+offset_right = 21.5
+offset_bottom = 173.0
+grow_horizontal = 2
+size_flags_horizontal = 4
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("1_dngvw")
+theme_override_font_sizes/font_size = 60
+text = "5
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Power" type="Label" parent="."]
+visible = false
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -93.5
+offset_top = 50.0
+offset_right = 93.5
+offset_bottom = 99.0
+grow_horizontal = 2
+size_flags_horizontal = 4
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("1_dngvw")
+theme_override_font_sizes/font_size = 40
+text = "Power: 0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Effect" type="Label" parent="."]
+visible = false
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -125.5
+offset_top = -100.0
+offset_right = 125.5
+offset_bottom = -51.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_horizontal = 4
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_constants/line_spacing = 0
+theme_override_fonts/font = ExtResource("1_dngvw")
+theme_override_font_sizes/font_size = 40
+text = "Card Effect:"
+
+[node name="PowerTutorial" type="Label" parent="."]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -496.0
+offset_top = 160.0
+offset_right = 496.0
+offset_bottom = 215.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("1_dngvw")
+theme_override_font_sizes/font_size = 45
+text = "Press SPACE repeatedly to build POWER!"
+horizontal_alignment = 1
+
+[node name="X" type="Label" parent="."]
+visible = false
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 50.0
+offset_top = -110.0
+offset_right = 93.0
+offset_bottom = -61.0
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("1_dngvw")
+theme_override_font_sizes/font_size = 40
+text = "X:"
+
+[node name="Y" type="Label" parent="."]
+visible = false
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 50.0
+offset_top = -40.0
+offset_right = 91.0
+offset_bottom = 9.0
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_dngvw")
+theme_override_font_sizes/font_size = 40
+text = "Y:"

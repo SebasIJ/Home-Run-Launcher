@@ -1,0 +1,122 @@
+[gd_scene load_steps=14 format=3 uid="uid://cdwtd7foise7n"]
+
+[ext_resource type="Script" path="res://SingleCard.gd" id="1_gu85e"]
+[ext_resource type="Texture2D" uid="uid://df3f2bu0s1blw" path="res://Art/Cards/Card1.PNG" id="2_xuvfc"]
+[ext_resource type="FontFile" uid="uid://bwtj66c5qnq6p" path="res://fonts/Xolonium-Regular.ttf" id="2_xxulr"]
+[ext_resource type="Texture2D" uid="uid://benhqpi1fxog8" path="res://Art/Cards/Card2.PNG" id="3_0jmua"]
+[ext_resource type="Texture2D" uid="uid://bcpj182m34vkg" path="res://Art/Cards/Card3.PNG" id="4_73k4t"]
+[ext_resource type="Texture2D" uid="uid://c47tq6sgcdgwf" path="res://Art/Cards/Card4.PNG" id="5_aub6w"]
+[ext_resource type="Texture2D" uid="uid://babplcmbhfxxd" path="res://Art/Cards/Card5.PNG" id="6_qdpkp"]
+[ext_resource type="Texture2D" uid="uid://dvd040cny2ctr" path="res://Art/Cards/Card6.PNG" id="7_7f3n6"]
+[ext_resource type="Texture2D" uid="uid://px2mibgfs8gd" path="res://Art/Cards/Card7.PNG" id="8_wyock"]
+[ext_resource type="Texture2D" uid="uid://dhmaesydd71vx" path="res://Art/Cards/Card8.PNG" id="9_ohcl1"]
+[ext_resource type="Texture2D" uid="uid://ccoxkxkm2awf1" path="res://Art/Cards/Card9.PNG" id="10_0md0w"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wy3cf"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_xuvfc")
+}],
+"loop": false,
+"name": &"1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_0jmua")
+}],
+"loop": false,
+"name": &"2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_73k4t")
+}],
+"loop": false,
+"name": &"3",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_aub6w")
+}],
+"loop": false,
+"name": &"4",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_qdpkp")
+}],
+"loop": false,
+"name": &"5",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_7f3n6")
+}],
+"loop": false,
+"name": &"6",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_wyock")
+}],
+"loop": false,
+"name": &"7",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_ohcl1")
+}],
+"loop": false,
+"name": &"8",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_0md0w")
+}],
+"loop": false,
+"name": &"9",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xxije"]
+size = Vector2(227, 307)
+
+[node name="Card" type="Area2D"]
+script = ExtResource("1_gu85e")
+
+[node name="Sprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_wy3cf")
+animation = &"1"
+
+[node name="CardNum" type="Label" parent="."]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -35.5
+offset_top = -60.0
+offset_right = 35.5
+offset_bottom = 60.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_xxulr")
+theme_override_font_sizes/font_size = 100
+text = "1"
+
+[node name="HitBox" type="CollisionShape2D" parent="."]
+position = Vector2(-0.5, 0.5)
+shape = SubResource("RectangleShape2D_xxije")
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]

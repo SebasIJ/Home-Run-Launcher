@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://cjy2a8txakhnm"]
+
+[ext_resource type="PackedScene" uid="uid://cdwtd7foise7n" path="res://SingleCard.tscn" id="1_po06v"]
+[ext_resource type="Script" path="res://Cards.gd" id="1_vjgiv"]
+
+[node name="CardChooser" type="Node2D"]
+position = Vector2(640, 450)
+script = ExtResource("1_vjgiv")
+
+[node name="Card" parent="." instance=ExtResource("1_po06v")]
+position = Vector2(-400, 0)
+
+[node name="Card2" parent="." instance=ExtResource("1_po06v")]
+
+[node name="Card3" parent="." instance=ExtResource("1_po06v")]
+position = Vector2(400, 0)
+
+[connection signal="cardChosen" from="Card" to="." method="_on_card_card_chosen"]
+[connection signal="cardChosen" from="Card2" to="." method="_on_card_2_card_chosen"]
+[connection signal="cardChosen" from="Card3" to="." method="_on_card_3_card_chosen"]

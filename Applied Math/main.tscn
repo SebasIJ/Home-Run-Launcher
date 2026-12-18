@@ -1,0 +1,133 @@
+[gd_scene load_steps=28 format=3 uid="uid://dwe6p3efuujc7"]
+
+[ext_resource type="PackedScene" uid="uid://cjy2a8txakhnm" path="res://Cards.tscn" id="1_fo8xe"]
+[ext_resource type="Script" path="res://main.gd" id="1_o325u"]
+[ext_resource type="PackedScene" uid="uid://luynajydncfp" path="res://ball_charge.tscn" id="2_n1abu"]
+[ext_resource type="PackedScene" uid="uid://dafhr6k53do7e" path="res://UI.tscn" id="2_wmrak"]
+[ext_resource type="Texture2D" uid="uid://bi84bnegwpm72" path="res://Art/Idle/Idle_0001.png" id="5_wwlut"]
+[ext_resource type="Texture2D" uid="uid://ckhr7c77y7wqc" path="res://Art/Idle/Idle_0002.png" id="6_l7u7y"]
+[ext_resource type="Texture2D" uid="uid://1rsvyfqyw23x" path="res://Art/Idle/Idle_0003.png" id="7_2wd08"]
+[ext_resource type="Texture2D" uid="uid://bw8q7f017d4s2" path="res://Art/Idle/Idle_0004.png" id="8_o8l1o"]
+[ext_resource type="Texture2D" uid="uid://bgm87g1u3dbri" path="res://Art/Idle/Idle_0005.png" id="9_ykagg"]
+[ext_resource type="Texture2D" uid="uid://ccd5cnm5p0y02" path="res://Art/Idle/Idle_0006.png" id="10_w0qce"]
+[ext_resource type="Texture2D" uid="uid://b8dbu7h38fdjd" path="res://Art/Idle/Idle_0007.png" id="11_8t1bs"]
+[ext_resource type="Texture2D" uid="uid://tjfjq8rkw7ci" path="res://Art/Idle/Idle_0008.png" id="12_vax3s"]
+[ext_resource type="Texture2D" uid="uid://0mjvc0kgsqqi" path="res://Art/Idle/Idle_0009.png" id="13_11kov"]
+[ext_resource type="Texture2D" uid="uid://v5eptaveoqbv" path="res://Art/Swing/Swing_0001.png" id="14_34ruy"]
+[ext_resource type="Texture2D" uid="uid://c5uw0ibshaeck" path="res://Art/Swing/Swing_0002.png" id="15_34uqb"]
+[ext_resource type="Texture2D" uid="uid://bac6scnhje143" path="res://Art/Swing/Swing_0003.png" id="16_kvdtf"]
+[ext_resource type="Texture2D" uid="uid://cqkmij0uardfk" path="res://Art/Swing/Swing_0004.png" id="17_pyip8"]
+[ext_resource type="Texture2D" uid="uid://c4adlse68c65y" path="res://Art/Swing/Swing_0005.png" id="18_fy4dm"]
+[ext_resource type="Texture2D" uid="uid://chu1hbm5r7e8p" path="res://Art/Swing/Swing_0006.png" id="19_q2t7p"]
+[ext_resource type="Texture2D" uid="uid://d0tid8rivahw0" path="res://Art/Swing/Swing_0007.png" id="20_opuff"]
+[ext_resource type="Texture2D" uid="uid://b7rwhirtw0kwm" path="res://Art/Swing/Swing_0008.png" id="21_as43l"]
+[ext_resource type="Texture2D" uid="uid://bhavd5nj6bc2i" path="res://Art/Swing/Swing_0009.png" id="22_u5ga1"]
+[ext_resource type="Texture2D" uid="uid://btqljtl8o8ocr" path="res://Art/Swing/Swing_0010.png" id="23_d4x8r"]
+[ext_resource type="Texture2D" uid="uid://cs6ehgi8e3ood" path="res://Art/Swing/Swing_0011.png" id="24_h5427"]
+[ext_resource type="Texture2D" uid="uid://nenxugynvfeq" path="res://Art/Swing/Swing_0012.png" id="25_og0us"]
+[ext_resource type="PackedScene" uid="uid://currvhp8kwebq" path="res://Background.tscn" id="26_sfbjk"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5ao6d"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_wwlut")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_l7u7y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_2wd08")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_o8l1o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ykagg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_w0qce")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_8t1bs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_vax3s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_11kov")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_34ruy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_34uqb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_kvdtf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_pyip8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_fy4dm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_q2t7p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_opuff")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_as43l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_u5ga1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_d4x8r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_h5427")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_og0us")
+}],
+"loop": false,
+"name": &"Swing",
+"speed": 16.0
+}]
+
+[node name="Node" type="Node"]
+script = ExtResource("1_o325u")
+
+[node name="Player" type="AnimatedSprite2D" parent="."]
+position = Vector2(266, 356)
+scale = Vector2(0.8, 0.8)
+sprite_frames = SubResource("SpriteFrames_5ao6d")
+animation = &"Idle"
+
+[node name="Ball" parent="." instance=ExtResource("2_n1abu")]
+
+[node name="Camera2D" type="Camera2D" parent="Ball"]
+limit_top = 0
+limit_bottom = 0
+
+[node name="CardChooser" parent="." instance=ExtResource("1_fo8xe")]
+position = Vector2(640, 1000)
+
+[node name="Interface" parent="." instance=ExtResource("2_wmrak")]
+
+[node name="PowerTimer" type="Timer" parent="."]
+
+[node name="ParallaxBackground" parent="." instance=ExtResource("26_sfbjk")]
+
+[connection signal="landed" from="Ball" to="." method="_on_ball_landed"]
+[connection signal="launchSuccess" from="Ball" to="." method="_on_ball_launch_success"]
+[connection signal="cardReady" from="CardChooser" to="." method="_on_card_chooser_card_ready"]
+[connection signal="timeout" from="PowerTimer" to="." method="_on_power_timer_timeout"]

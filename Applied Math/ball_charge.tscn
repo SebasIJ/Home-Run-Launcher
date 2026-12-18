@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3 uid="uid://luynajydncfp"]
+
+[ext_resource type="Script" path="res://Ball.gd" id="1_10a6f"]
+[ext_resource type="Texture2D" uid="uid://crp5r8ierwkhn" path="res://Art/PowerEffect.png" id="1_bowdq"]
+[ext_resource type="Texture2D" uid="uid://bt6vkwkqkflfv" path="res://Art/Ball.png" id="2_3w0we"]
+[ext_resource type="Texture2D" uid="uid://oixt2wgkkb47" path="res://Art/Arrow.png" id="4_ti1fp"]
+
+[node name="Ball" type="Node2D"]
+position = Vector2(640, 360)
+script = ExtResource("1_10a6f")
+
+[node name="PowerSprite" type="Sprite2D" parent="."]
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("1_bowdq")
+
+[node name="BallSprite" type="Sprite2D" parent="."]
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("2_3w0we")
+
+[node name="ArrowSprite" type="Sprite2D" parent="."]
+visible = false
+texture = ExtResource("4_ti1fp")
